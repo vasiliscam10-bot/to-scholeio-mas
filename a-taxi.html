@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Α΄ Τάξη Δημοτικού – Μαθήματα, λύσεις και φύλλα εργασίας | Το Σχολείο μας</title>
+<meta name="description" content="Όλα τα μαθήματα της Α΄ Δημοτικού: λύσεις ασκήσεων, φύλλα εργασίας, κουίζ και κριτήρια αξιολόγησης.">
+<meta property="og:title" content="Α΄ Τάξη Δημοτικού – Μαθήματα, λύσεις και φύλλα εργασίας | Το Σχολείο μας">
+<meta property="og:description" content="Όλα τα μαθήματα της Α΄ Δημοτικού: λύσεις ασκήσεων, φύλλα εργασίας, κουίζ και κριτήρια αξιολόγησης.">
+<meta property="og:locale" content="el_GR">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@500;700&family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef3f8;--card:#fff;--ink:#14213d;--mute:#4d5b78;--line:#d3dce9;--board:#16423c;--chalk:#f6f3e4;--brand:#16423c;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1626;--card:#19233a;--ink:#eef2fa;--mute:#a9b5cc;--line:#2c3a58;--board:#0d2f2a;--chalk:#f6f3e4;--brand:#7fd6c2;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1626;--card:#19233a;--ink:#eef2fa;--mute:#a9b5cc;--line:#2c3a58;--board:#0d2f2a;--chalk:#f6f3e4;--brand:#7fd6c2;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.6 "Noto Sans","Segoe UI",system-ui,Arial,sans-serif}
+h1,h2,h3,.logo{font-family:Comfortaa,"Noto Sans",system-ui,sans-serif;line-height:1.15;margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:auto;padding:0 28px}
+header{background:var(--board);color:var(--chalk)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:84px;flex-wrap:wrap}
+.logo{font-size:1.7rem;font-weight:700;text-decoration:none}
+nav a{text-decoration:none;font-weight:600;font-size:1.05rem;margin-left:26px}
+nav a:hover{text-decoration:underline}
+.hero{background:var(--board);color:var(--chalk);padding:56px 0 150px}
+.hero h1{font-size:clamp(2.2rem,6vw,4.2rem);font-weight:700;max-width:16ch}
+.hero p{font-size:1.3rem;max-width:44ch;margin:20px 0 0;opacity:.92}
+.pull{margin-top:-100px;padding-bottom:40px}
+h2{font-size:clamp(1.6rem,3.4vw,2.3rem);margin:0 0 22px}
+.grades{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px}
+.g{display:flex;flex-direction:column;justify-content:space-between;min-height:230px;padding:26px 28px;border-radius:26px;background:var(--c);color:var(--t);text-decoration:none;box-shadow:0 10px 26px rgba(10,20,50,.18);transition:transform .15s}
+.g:hover,.g:focus-visible{transform:translateY(-5px)}
+.g b{font:700 5.6rem/1 Comfortaa,sans-serif}
+.g span{font-size:1.5rem;font-weight:700}
+.g small{display:block;font-size:1.05rem;font-weight:600;opacity:.9}
+.aud{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px;margin:56px 0 24px}
+.aud div{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:28px}
+.aud h3{font-size:1.4rem;margin-bottom:8px}
+.aud i{display:block;font-style:normal;font-size:3.2rem;line-height:1;margin-bottom:12px}
+.aud p{margin:0;color:var(--mute);font-size:1.1rem}
+.top{background:var(--c);color:var(--t);padding:34px 0 40px}
+.crumbs{font-size:1.05rem;margin-bottom:12px;font-weight:600}
+.crumbs a{text-decoration:underline}
+.top h1{font-size:clamp(2rem,5vw,3.4rem)}
+.body{padding:34px 0 60px}
+.subj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:22px}
+.s{display:flex;flex-direction:column;align-items:flex-start;gap:10px;min-height:200px;padding:26px;background:var(--card);border:2px solid var(--line);border-top:12px solid var(--c);border-radius:22px;text-decoration:none;font:700 1.45rem/1.2 Comfortaa,sans-serif;transition:transform .15s}
+.s:hover,.s:focus-visible{transform:translateY(-5px)}
+.s i{font-style:normal;font-size:3.4rem;line-height:1}
+.tabs{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:28px}
+.tab{border:2px solid var(--line);background:var(--card);color:var(--ink);padding:14px 28px;border-radius:999px;font:700 1.1rem "Noto Sans",sans-serif;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--c);color:var(--t);border-color:var(--c)}
+.note{background:var(--card);border-left:8px solid var(--c);border-radius:14px;padding:18px 22px;font-size:1.1rem;margin:0 0 26px}
+.pack{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:26px;margin-bottom:22px}
+.pack h3{font-size:1.4rem;margin-bottom:16px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px;padding:12px 4px;border-top:1px solid var(--line);font-size:1.15rem;font-weight:600}
+.pack .row:first-of-type{border-top:0}
+.btn{display:inline-block;background:var(--c);color:var(--t);padding:12px 26px;border-radius:14px;text-decoration:none;font-weight:700;font-size:1.05rem;white-space:nowrap}
+.btn:hover{filter:brightness(1.08)}
+.badge{background:var(--line);color:var(--mute);padding:6px 16px;border-radius:999px;font-size:1rem;font-weight:700;white-space:nowrap}
+footer{background:var(--board);color:var(--chalk);text-align:center;padding:34px 20px;font-size:1.05rem}
+:focus-visible{outline:4px solid #ffb703;outline-offset:3px}
+@media (max-width:640px){body{font-size:17px}.wrap{padding:0 18px}.row{flex-wrap:wrap}.g b{font-size:4.6rem}nav a{margin:0 18px 0 0}}
+.g{position:relative}
+.g em{position:absolute;top:16px;right:22px;font-style:normal;font-size:4rem;line-height:1}
+.hero{position:relative;overflow:hidden}
+.hero .wrap{position:relative}
+.decor{position:absolute;inset:0;pointer-events:none}
+.decor span{position:absolute;font-size:clamp(3rem,8vw,7rem);line-height:1}
+@media (max-width:640px){.decor{opacity:.35}}
+.pdfv{position:fixed;inset:0;z-index:50;background:var(--bg);display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px)}
+.pdfbar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 20px;background:var(--board);color:var(--chalk);font-size:1.1rem}
+.pdfbar a{color:inherit;margin-right:18px;font-weight:600}
+.pdfbar button{border:0;border-radius:12px;padding:10px 18px;font:700 1rem "Noto Sans",sans-serif;cursor:pointer;background:var(--chalk);color:var(--board)}
+.pdfv iframe{flex:1;border:0;width:100%}
+.s{padding:0;gap:0;min-height:0;overflow:hidden}
+.s .art{align-self:stretch;height:170px;display:flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(135deg,var(--a),var(--b))}
+.s .art span{font-size:3.2rem;line-height:1}
+.s .art span:first-child{font-size:5rem}
+.s .lab{padding:18px 24px 24px}
+
+a.tab{display:inline-block;text-decoration:none}
+.pack[hidden]{display:none}
+footer{padding-bottom:34px}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="index.html">📚 Το Σχολείο μας</a><nav><a href="index.html">Αρχική</a></nav></div></header>
+<section class="top" style="--c:#e63946;--t:#fff"><div class="wrap"><div class="crumbs"><a href="index.html">Αρχική</a> › Α΄ Τάξη</div><h1>Α΄ Τάξη – διάλεξε μάθημα</h1></div></section><div class="wrap body" style="--c:#e63946;--t:#fff"><div class="subj"><a class="s" href="a-taxi-glossa.html"><div class="art" style="--a:#ffd9e2;--b:#ffb5c9"><span>✏️</span><span>📖</span><span>🔤</span></div><div class="lab">Γλώσσα</div></a><a class="s" href="a-taxi-mathimatika.html"><div class="art" style="--a:#d6e8ff;--b:#a9ceff"><span>➗</span><span>📐</span><span>🧮</span></div><div class="lab">Μαθηματικά</div></a><a class="s" href="a-taxi-meleti.html"><div class="art" style="--a:#d8f5d0;--b:#a8e6a0"><span>🌳</span><span>🦋</span><span>🌍</span></div><div class="lab">Μελέτη Περιβάλλοντος</div></a><a class="s" href="a-taxi-theatriki.html"><div class="art" style="--a:#f3dcff;--b:#ddb3fb"><span>🎭</span><span>🎬</span><span>🎤</span></div><div class="lab">Θεατρική Αγωγή</div></a><a class="s" href="a-taxi-tpe.html"><div class="art" style="--a:#d4f3f7;--b:#9fe3ec"><span>💻</span><span>🖱️</span><span>🤖</span></div><div class="lab">Τ.Π.Ε.</div></a></div></div>
+<footer>Εκπαιδευτικό υλικό για εκπαιδευτικούς, γονείς και μαθητές του Δημοτικού.</footer>
+</body>
+</html>
